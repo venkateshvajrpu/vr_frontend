@@ -1,0 +1,45 @@
+.drop-zone {
+  border: 2px dashed #ccc;
+  border-radius: 12px;
+  padding: 40px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: #fafafa;
+
+  &:hover, &.dragover {
+    border-color: #4fc3f7;
+    background: #e3f2fd;
+  }
+
+  &.has-file {
+    border-color: #1a2e4a;
+    background: #f0f4ff;
+  }
+
+  .upload-icon { font-size: 40px; margin-bottom: 12px; }
+  .upload-text { font-weight: 600; color: #333; font-size: 15px; }
+  .upload-sub { color: #aaa; font-size: 13px; margin-top: 4px; }
+
+  .file-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    justify-content: center;
+
+    .file-icon { font-size: 28px; }
+    .file-name { font-weight: 600; color: #1a2e4a; }
+    .file-size { color: #888; font-size: 12px; }
+
+    .remove-btn {
+      background: none;
+      border: none;
+      color: #e53935;
+      cursor: pointer;
+      font-size: 14px;
+      padding: 4px 8px;
+      border-radius: 4px;
+      &:hover { background: #ffebee; }
+    }
+  }
+}

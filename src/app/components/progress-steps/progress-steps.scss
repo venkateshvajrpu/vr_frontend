@@ -1,0 +1,54 @@
+.steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.step-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+
+  .circle {
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    border: 2px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 600;
+    background: #fff;
+    color: #aaa;
+    transition: all 0.2s;
+  }
+
+  .label { font-size: 11px; color: #aaa; font-weight: 500; }
+
+  &.active {
+    .circle { border-color: #1a2e4a; background: #1a2e4a; color: #fff; }
+    .label { color: #1a2e4a; }
+  }
+
+  &.done {
+    .circle { border-color: #4fc3f7; background: #4fc3f7; color: #fff; }
+    .label { color: #555; }
+  }
+}
+
+.connector {
+  width: 48px; height: 2px;
+  background: #ddd;
+  margin: 0 4px;
+  margin-bottom: 18px;
+  transition: background 0.2s;
+
+  &.done { background: #4fc3f7; }
+}

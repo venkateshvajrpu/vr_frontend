@@ -1,0 +1,63 @@
+.upload-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+
+  .card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+
+    h2 { font-size: 24px; color: #1a2e4a; margin-bottom: 8px; }
+    .hint { color: #888; font-size: 13px; margin-bottom: 28px; }
+  }
+
+  .job-section {
+    margin-top: 28px;
+
+    label { display: block; font-weight: 600; color: #333; margin-bottom: 8px; font-size: 14px; }
+    .optional { font-weight: 400; color: #aaa; font-size: 12px; }
+
+    textarea {
+      width: 100%;
+      border: 1.5px solid #ddd;
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: #333;
+      resize: vertical;
+      font-family: inherit;
+      transition: border-color 0.2s;
+
+      &:focus { outline: none; border-color: #4fc3f7; }
+    }
+  }
+
+  .error {
+    color: #e53935;
+    background: #fff5f5;
+    border: 1px solid #ffcdd2;
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin-top: 16px;
+    font-size: 13px;
+  }
+
+  .btn-upload {
+    margin-top: 28px;
+    width: 100%;
+    padding: 14px;
+    background: #1a2e4a;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+
+    &:hover:not(:disabled) { background: #2a4066; }
+    &:disabled { opacity: 0.5; cursor: not-allowed; }
+  }
+}
